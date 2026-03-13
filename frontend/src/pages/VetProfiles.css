@@ -1,0 +1,127 @@
+.vet-container {
+    position: relative;
+    min-height: 100vh;
+    padding: 60px 40px;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.video-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.page-header h1 {
+    font-size: 36px;
+}
+
+.vet-controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.vet-controls input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    width: 220px;
+}
+
+.vet-controls select {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+.vet-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.vet-card {
+    background: rgba(15, 35, 24, 0.85);
+    padding: 25px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.vet-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.vet-card h3 {
+    margin-bottom: 8px;
+}
+
+.vet-card p {
+    font-size: 14px;
+}
+
+.vet-actions {
+    margin-top: 15px;
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.call-btn {
+    background: #ef4444;
+    padding: 8px 14px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+}
+
+.map-btn {
+    background: #22c55e;
+    padding: 8px 14px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+}
+
+.book-btn {
+    background: #2563eb;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+@media(max-width:768px) {
+    .vet-container {
+        padding: 40px 20px;
+    }
+    .page-header h1 {
+        font-size: 28px;
+    }
+}

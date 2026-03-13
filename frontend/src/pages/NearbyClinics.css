@@ -1,0 +1,95 @@
+.clinic-container {
+    position: relative;
+    min-height: 100vh;
+    padding: 60px 40px;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.video-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.location-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #22c55e;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+.location-text {
+    margin-top: 10px;
+    color: #9be15d;
+}
+
+.clinic-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.clinic-card {
+    background: rgba(15, 35, 24, 0.85);
+    padding: 20px;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.clinic-card:hover {
+    transform: translateY(-5px);
+}
+
+.clinic-actions {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.call-btn {
+    background: #22c55e;
+    padding: 8px 14px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+}
+
+.map-btn {
+    background: #2563eb;
+    padding: 8px 14px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+}
+
+@media(max-width:768px) {
+    .clinic-container {
+        padding: 40px 20px;
+    }
+    .clinic-actions {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,96 @@
+.tips-container {
+    position: relative;
+    min-height: 100vh;
+    padding: 60px 40px;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.video-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+}
+
+.tips-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.tips-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.tips-controls input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    width: 220px;
+}
+
+.tips-controls select {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.tip-card {
+    background: rgba(15, 35, 24, 0.85);
+    padding: 20px;
+    border-radius: 14px;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.tip-card:hover {
+    transform: translateY(-6px);
+}
+
+.tip-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.tip-card p {
+    font-size: 14px;
+    color: #cce3d6;
+}
+
+.tip-category {
+    display: inline-block;
+    margin-top: 10px;
+    background: #22c55e;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+@media(max-width:768px) {
+    .tips-container {
+        padding: 40px 20px;
+    }
+}

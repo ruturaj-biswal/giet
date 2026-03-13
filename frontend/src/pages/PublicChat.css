@@ -1,0 +1,102 @@
+.chat-container {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'DM Sans', sans-serif;
+    color: white;
+}
+
+.video-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: -1;
+}
+
+.join-card {
+    background: rgba(15, 35, 24, 0.9);
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.join-card input {
+    padding: 10px;
+    margin-top: 10px;
+    width: 200px;
+    border: none;
+    border-radius: 6px;
+}
+
+.join-card button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #22c55e;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.chat-card {
+    width: 600px;
+    max-width: 90%;
+    background: rgba(15, 35, 24, 0.9);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.chat-box {
+    height: 350px;
+    overflow-y: auto;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.msg {
+    margin-bottom: 8px;
+}
+
+.chat-input {
+    display: flex;
+    gap: 10px;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+}
+
+.chat-input button {
+    padding: 10px 20px;
+    background: #22c55e;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+@media(max-width:768px) {
+    .chat-card {
+        width: 95%;
+    }
+}

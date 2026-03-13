@@ -5,8 +5,15 @@ import bcrypt
 
 from flask_mail import Mail, Message
 
+# SOCKET.IO
+from flask_socketio import SocketIO, send
+
+# ---------------- APP ----------------
+
 app = Flask(__name__)
 CORS(app)
+
+socketio = SocketIO(app, cors_allowed_origins="*")
 
 # ---------------- EMAIL CONFIG ----------------
 
@@ -18,7 +25,9 @@ app.config['MAIL_PASSWORD'] = 'fnazvueuxkyquliw'
 
 mail = Mail(app)
 
-# -------- SIGNUP --------
+# =====================================================
+#                AUTH SYSTEM
+# =====================================================
 
 @app.route("/signup", methods=["POST"])
 def signup():
@@ -50,7 +59,9 @@ def signup():
     return jsonify({"message": "Signup successful"})
 
 
-# -------- LOGIN --------
+# =====================================================
+#                LOGIN
+# =====================================================
 
 @app.route("/login", methods=["POST"])
 def login():
@@ -73,7 +84,9 @@ def login():
     return jsonify({"message": "Invalid email or password"}), 401
 
 
-# -------- BOOK APPOINTMENT --------
+# =====================================================
+#           BOOK APPOINTMENT + EMAIL
+# =====================================================
 
 @app.route("/book-appointment", methods=["POST"])
 def book_appointment():
@@ -122,5 +135,22 @@ Thank you for using PetCare 🐾
     return jsonify({"message": "Appointment booked and email sent!"})
 
 
+# =====================================================
+#             PUBLIC CHAT (SOCKET.IO)
+# =====================================================
+
+@socketio.on("message")
+def handle_message(data):
+
+    print("Message received:", data)
+
+    # broadcast to all users
+    send(data, broadcast=True)
+
+
+# =====================================================
+#                SERVER START
+# =====================================================
+
 if __name__ == "__main__":
-    app.run(debug=True)
+    socketio.run(app, host="0.0.0.0", port=5000, debug=True)

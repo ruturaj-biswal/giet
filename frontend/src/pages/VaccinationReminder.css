@@ -1,0 +1,81 @@
+.vaccine-container {
+    position: relative;
+    min-height: 100vh;
+    padding: 60px 40px;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.video-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.form-card {
+    max-width: 400px;
+    margin: auto;
+    background: rgba(15, 35, 24, 0.85);
+    padding: 25px;
+    border-radius: 16px;
+}
+
+.form-card input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+.form-card button {
+    width: 100%;
+    padding: 10px;
+    background: #22c55e;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+.reminder-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.reminder-card {
+    background: rgba(15, 35, 24, 0.85);
+    padding: 20px;
+    border-radius: 14px;
+}
+
+.delete-btn {
+    margin-top: 10px;
+    background: #ef4444;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
